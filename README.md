@@ -4,7 +4,7 @@ Hobben Cloud Database is a JavaScript application that uses Google Firebase Fire
 
 I developed this software to strengthen my skills in cloud database integration, data management, asynchronous programming, and secure database connections. This project provides a foundation for adding persistent data storage to the Hobben web application.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/xb6GDGhc-p4)
 
 # Cloud Database
 
